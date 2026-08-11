@@ -99,10 +99,10 @@ def get_vjepa_video_classification_results(classifier, out_patch_features_pt):
 def run_sample_inference():
     # HuggingFace model repo name
     hf_model_name = (
-        "facebook/vjepa2-vitg-fpc64-384"  # Replace with your favored model, e.g. facebook/vjepa2-vitg-fpc64-384
+        "facebook/vjepa2_1_vitb_dist_vitG_384"  # Replace with your favored model, e.g. facebook/vjepa2-vitg-fpc64-384
     )
     # Path to local PyTorch weights
-    pt_model_path = "YOUR_MODEL_PATH"
+    pt_model_path = "/home/firedust/JEPA/vjepa2/checkpoints/vjepa2_1_vitb_dist_vitG_384.pt"
 
     sample_video_path = "sample_video.mp4"
     # Download the video if not yet downloaded to local path
